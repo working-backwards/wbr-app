@@ -26,7 +26,7 @@ const labelMap = new Map([["MM", "M"], ["BB", "B"], ["KK", "K"], ["bps", "bps"],
 const env = window.env;
 const domain = window.location.hostname;
 var docsAnchorTag = document.createElement('a');
-docsAnchorTag.href = "https://app.workingbackwards.com/docs/index.html";
+docsAnchorTag.href = "https://docs.workingbackwards.com/wbr-app/";
 
 var docsSpan = document.createElement('span');
 docsSpan.style.cssText = "color:#B59154; font-size: larger;";
